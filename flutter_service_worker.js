@@ -12,8 +12,8 @@ const RESOURCES = {"assets/assets/stocktaking.json": "5d06f4406a0d28b460fe6c2b5d
 "assets/fonts/MaterialIcons-Regular.otf": "7ec28fd9a84f80ec048d926d9c1e5668",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "e986ebe42ef785b27164c36a9abc7818",
-"version.json": "425d7ae5f096b12c8524413048d26633",
-"flutter_bootstrap.js": "925f0905f634bc4bf6e78491603b1c5d",
+"version.json": "b6ba75546a8d63670260ec5937654858",
+"flutter_bootstrap.js": "8d6b76987cfec036fdeb66cf461b1832",
 "flutter.js": "4b2350e14c6650ba82871f60906437ea",
 "icons/Icon-maskable-192.png": "7fc7888aa4be77c035dd85d3fabcdbac",
 "icons/Icon-192.png": "7fc7888aa4be77c035dd85d3fabcdbac",
@@ -33,7 +33,7 @@ const RESOURCES = {"assets/assets/stocktaking.json": "5d06f4406a0d28b460fe6c2b5d
 "/": "340dda2a45ec1c8d5b8476d23a3547ad",
 "manifest.json": "9c9cd9cbcdd1aa923b64f32f431605d4",
 "favicon.png": "149c903a99b8db8031b3fecea8115315",
-"main.dart.js": "986b03cc22eb7e5486d94d09dca7b7e4"};
+"main.dart.js": "fcc4e0f895a46c84790f2f783169cb15"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
